@@ -31,8 +31,8 @@ _Jun. 2025 – Dec. 2025 (Expected)_ -->
 ## Publications
 
 - **Self-Supervised Object-Centric Cross-View Reasoning from a Single Image**  
-  AUTHORS_TBD  
-  _VENUE_TBD_  
+  SeungHyup Baek, Chanyoung Ko, Junseok Kim, Tal Daniel, Jae Won Cho  
+  _ICLR 2027_  
   [[Project Page]](https://sites.google.com/view/particletransport/home)
 
 - **Stay in your lane: Role Specific Queries with Overlap Suppression Loss for Dense Video Captioning**  
